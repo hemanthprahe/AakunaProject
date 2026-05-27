@@ -6,7 +6,7 @@ export default function Header() {
     <header className={styles.header}>
     <div className={styles.navv}>
       <div className={styles.logoWrap}>
-            <Image src="/images/logo.png" alt="logo" width={150} height={170} />
+            <Image src="/images/Logo.png" alt="logo" width={150} height={170} />
           </div>
     
 

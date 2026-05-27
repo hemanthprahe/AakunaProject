@@ -31,7 +31,7 @@ const cars = [
     model: 'QX60',
     year: '2014',
     price: '$43,000',
-    image: '/images/car_04.png',
+    image: '/images/Car_04.png',
   },
 ]
 
