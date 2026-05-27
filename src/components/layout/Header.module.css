@@ -1,0 +1,157 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+  /* background-color: #6c3aa8; */
+}
+
+/* TOP BAR */
+
+.topBar {
+  /* background: rgba(255,255,255,0.92); */
+  /* border-bottom: 1px solid rgba(0,0,0,0.08); */
+  height: 38px;
+}
+
+.topInner {
+  width: 100%;
+  max-width: 1480px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  gap:20px;
+}
+
+.leftInfo {
+  display: flex;
+  gap: 22px;
+
+  font-size: 13px;
+  color: #666;
+}
+
+.rightArea {
+  display: flex;
+  align-items: center;
+}
+
+.hoursBtn {
+  height: 38px;
+  padding: 0 18px;
+
+  border: none;
+  background: #efefef;
+
+  color: #555;
+  font-size: 13px;
+
+  border-left: 1px solid #ddd;
+  border-right: 1px solid #ddd;
+
+  cursor: pointer;
+}
+
+.socials {
+  display: flex;
+  
+}
+
+.socials a {
+  width: 38px;
+  height: 38px;
+
+  background: #4a4a4a;
+  color: white;
+  
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-decoration: none;
+  font-size: 16px;
+}
+
+/* NAVBAR */
+
+.navbar {
+  /* background: rgba(255,255,255,0.94); */
+}
+.nava{
+  display:flex;
+  gap:2px;
+}
+.navv{
+  display:flex;
+  justify-content: center;
+  /* margin: 0 auto; */
+  /* background-color: orange; */
+}
+
+.navInner {
+  width: 100%;
+  max-width: 1480px;
+  margin: 0 auto;
+  display: flex;
+}
+
+
+/* LOGO */
+
+.logoWrap {
+  /* Prevent the logo from overlapping/hiding nav content on the first line */
+  /* margin-top: 0; */
+  /* z-index: 20; */
+  /* position: relative; */
+}
+
+/* NAV */
+
+.nav {
+  flex: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+  /* margin-left: 30px; */
+
+  height: 70px;
+  background-color: #f4f2f2;
+}
+
+.nav a {
+  position: relative;
+
+  text-decoration: none;
+  color: #555;
+
+  font-size: 15px;
+  font-weight: 500;
+
+  padding: 25px 0;
+}
+
+/* DOTTED SEPARATORS */
+
+.nav a:not(:last-child)::after {
+  content: '';
+
+  position: absolute;
+  right: -28px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  height: 32px;
+  border-right: 1px dotted #cfcfcf;
+}
+
+.active {
+  color: #6c3aa8 !important;
+  font-weight: 700;
+}

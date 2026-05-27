@@ -1,0 +1,181 @@
+.section {
+  padding: 30px 0;
+  background: #f7f7f7;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* TITLE */
+
+.title {
+  display: inline-block;
+
+  font-size: 22px;
+  font-weight: 700;
+  color: #5b4b8a;
+
+  border-bottom: 2px solid #5b4b8a;
+
+  padding-bottom: 6px;
+  margin-bottom: 24px;
+
+  position: relative;
+}
+
+.title::after {
+  content: '';
+
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+
+  border-left: 10px solid #5b4b8a;
+  border-top: 8px solid transparent;
+}
+
+/* SLIDER */
+
+.slider {
+  position: relative;
+}
+
+.track {
+  display: flex;
+  overflow-x: auto;
+
+  scrollbar-width: none;
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}
+
+/* CARD */
+
+.card {
+  min-width: 300px;
+  height: 300px;
+
+  background: white;
+  border: 1px solid #ddd;
+
+  text-decoration: none;
+  color: #555;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.gray {
+  background: #e5e5e5;
+}
+
+.header {
+  text-align: center;
+
+  padding: 18px 10px;
+
+  font-size: 22px;
+  font-weight: 700;
+  color: #666;
+}
+
+/* IMAGE */
+
+.imageWrap {
+  flex: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 15px;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* FOOTER */
+
+.footer {
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 13px;
+
+  position: relative;
+}
+
+.corner {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+
+  border-left: 10px solid transparent;
+  border-bottom: 10px solid #666;
+}
+
+/* ARROWS */
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: 32px;
+  height: 32px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: rgba(255,255,255,0.95);
+
+  font-size: 24px;
+  color: #777;
+
+  cursor: pointer;
+  z-index: 5;
+}
+
+.left {
+  left: -15px;
+}
+
+.right {
+  right: -15px;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .arrow {
+    display: none;
+  }
+
+  .card {
+    min-width: 240px;
+  }
+}
+
+@media (max-width: 768px) {
+  .track {
+    flex-direction: column;
+    overflow-x: visible;
+    overflow-y: visible;
+    gap: 16px;
+  }
+
+  .card {
+    min-width: 100%;
+    width: 100%;
+  }
+}

@@ -1,0 +1,263 @@
+/* ── About Section ──────────────────────────────────────── */
+
+.section {
+  background: #fff url('/images/welocme_bg.png') center top / cover no-repeat;
+  padding: 48px 24px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Heading */
+
+.heading {
+  font-family: Arial, sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #6b35a8;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+
+  padding-bottom: 6px;
+  border-bottom: 3px solid #6b35a8;
+
+  display: inline-block;
+  position: relative;
+
+  margin-bottom: 32px;
+}
+
+.heading::after {
+  content: '▶';
+
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+
+  font-size: 0.6rem;
+  color: #6b35a8;
+}
+
+.body {
+  font-family: Arial, sans-serif;
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.7;
+
+  margin-bottom: 48px;
+}
+
+/* Pillars */
+
+.pillars {
+  display: flex;
+  flex-wrap: wrap;
+
+  background: transparent;
+  padding: 26px 22px;
+}
+
+/* SIDE DIAMONDS */
+
+.pillar {
+  position: relative;
+
+  width: 350px;
+  height: 350px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 26px 22px;
+}
+
+.pillar::before {
+  content: '';
+
+  position: absolute;
+  inset: 0;
+
+  background:
+    url('/images/gray_bg.png')
+    center / contain no-repeat;
+
+  pointer-events: none;
+}
+
+.pillarIcon {
+  margin-bottom: 16px;
+  position: relative;
+  z-index: 1;
+}
+
+.pillarTitle {
+  font-family: Arial, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+
+  color: #333;
+
+  margin-bottom: 8px;
+
+  position: relative;
+  z-index: 1;
+}
+
+.pillarText {
+  font-family: Arial, sans-serif;
+  font-size: 0.78rem;
+  color: #777;
+  line-height: 1.5;
+
+  z-index: 1;
+}
+
+/* CENTER DIAMOND */
+
+.centerDiamond {
+  position: relative;
+
+  width: 350px;
+  height: 350px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.runnerIcon {
+  position: absolute;
+
+  right: 20%;
+  bottom: 84%;
+
+  width: 98px;
+  height: 98px;
+
+  background:
+    url('/images/dedicated_hover.png')
+    center / contain no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 5;
+}
+
+.runnerIcon img {
+  width: 34px;
+  height: auto;
+}
+
+.diamondWrap {
+  width: 350px;
+  height: 350px;
+
+  background:
+    url('/images/viloet_bg.png')
+    center / contain no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 70px 22px 26px;
+}
+
+.runnerIcon,
+.diamondTitle,
+.diamondText,
+.readMore {
+  text-align: center;
+
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.runnerIcon {
+  margin-bottom: 8px;
+}
+
+.diamondTitle {
+  font-family: Arial, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+
+  color: white;
+
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+
+  margin-bottom: 8px;
+
+  display: block;
+}
+
+.diamondText {
+  font-family: Arial, sans-serif;
+  font-size: 0.65rem;
+
+  color: rgba(255,255,255,0.85);
+
+  line-height: 1.5;
+
+  display: block;
+
+  margin: 0 auto 10px;
+
+  padding: 0 6px;
+  max-width: 220px;
+}
+
+.readMore {
+  display: inline-block;
+
+  font-family: Arial, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+
+  color: white;
+
+  border-bottom: 1px solid rgba(255,255,255,0.5);
+
+  padding-bottom: 1px;
+
+  text-decoration: none;
+
+  transition: opacity 0.3s ease;
+}
+
+.readMore:hover {
+  opacity: 0.75;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .pillars {
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+
+    padding: 32px 16px;
+  }
+
+  /* .pillar::before {
+    display: none;
+  } */
+
+  .centerDiamond {
+    order: -1;
+  }
+}
